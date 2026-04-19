@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentation - Calculatrice</title>
+  <style>
+    :root {
+      --bg: #eef4ff;
+      --card: #ffffff;
+      --text: #1f2a44;
+      --muted: #5a6785;
+      --primary: #2e5aac;
+      --border: #d5def1;
+      --accent: #e8f0ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(160deg, #eef4ff 0%, #e3ecff 45%, #f7faff 100%);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 8px 22px rgba(25, 55, 120, 0.08);
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      color: var(--primary);
+      font-size: 1.9rem;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 1.3rem;
+    }
+
+    p {
+      margin: 0 0 10px;
+      line-height: 1.55;
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 8px 20px rgba(31, 42, 68, 0.06);
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin: 6px 0;
+      color: var(--text);
+    }
+
+    .cmd {
+      background: #111827;
+      color: #e5ecff;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-family: "Courier New", monospace;
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+
+    .shots {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 1fr;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    figure {
+      margin: 0 auto;
+      background: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      width: 100%;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      border: 1px solid #c8d5f0;
+      background: #fff;
+    }
+
+    figcaption {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      margin: 18px 0 36px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1>Documentation du projet Calculatrice</h1>
+      <p>Cette application est une calculatrice graphique developpee avec Python et Tkinter.</p>
+      <p>Le bouton About affiche maintenant une boite de message locale dans l'application.</p>
+      <p><a href="historique.html">Voir l historique des modifications</a></p>
+      <div class="cmd">python3 Calculatrice.py</div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Fonctionnalites</h2>
+        <ul>
+          <li>Saisie des chiffres via des boutons</li>
+          <li>Operations de base: +, -, *, /</li>
+          <li>Effacement rapide avec le bouton C</li>
+          <li>Calcul du resultat avec le bouton =</li>
+          <li>Fenetre About via une boite de message</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Prerequis</h2>
+        <ul>
+          <li>Python 3.x</li>
+          <li>Tkinter (inclus avec la plupart des distributions Python macOS)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Structure du projet</h2>
+        <ul>
+          <li>Calculatrice.py: script principal</li>
+          <li>docs/: documentation et captures</li>
+          <li>scripts/: scripts utilitaires (capture d ecran)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Limites actuelles</h2>
+        <ul>
+          <li>L'evaluation est basee sur eval()</li>
+          <li>Pas encore de tests automatiques</li>
+          <li>Operations avancees non implantees</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card shots">
+      <h2>Captures</h2>
+      <figure>
+        <img src="images/capture-calculatrice.png" alt="Capture de l'interface calculatrice">
+        <figcaption>Interface principale de la calculatrice.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/capture-about.png" alt="Capture de la boite About">
+        <figcaption>Boite About de l'application.</figcaption>
+      </figure>
+    </section>
+
+    <footer>
+      Documentation HTML du projet Calculatrice
+    </footer>
+  </main>
+</body>
+</html>

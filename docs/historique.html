@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historique des modifications - Calculatrice</title>
+  <style>
+    :root {
+      --bg: #edf3ff;
+      --card: #ffffff;
+      --text: #1f2a44;
+      --muted: #5a6785;
+      --primary: #2e5aac;
+      --border: #d5def1;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(160deg, #eef4ff 0%, #e3ecff 45%, #f7faff 100%);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(31, 42, 68, 0.06);
+      margin-bottom: 16px;
+    }
+
+    h1, h2 {
+      margin: 0 0 12px;
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .entry {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #fafcff;
+    }
+
+    .meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    li { margin: 6px 0; }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Historique des modifications</h1>
+      <p>Ce fichier est maintenu a chaque changement demande dans le projet.</p>
+      <p><a href="documentation.html">Retour a la documentation</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Journal</h2>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.1.3</div>
+        <ul>
+          <li>Reduction de la taille globale de l interface (fenetre, typographies, marges) pour un affichage plus compact.</li>
+          <li>Reduction de la taille des boutons de la calculatrice pour diminuer l encombrement visuel.</li>
+          <li>Regeneration des captures d ecran de documentation avec la nouvelle interface.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.1.2</div>
+        <ul>
+          <li>Suppression du fichier README.md a la racine du projet.</li>
+          <li>La documentation et l historique HTML dans docs/ deviennent la source principale d information.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.1.1</div>
+        <ul>
+          <li>Fusion des deux fichiers README en une documentation unique a la racine du projet.</li>
+          <li>Suppression de docs/README.md devenu redondant.</li>
+          <li>Mise a jour des liens de documentation dans README.md.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.1.0</div>
+        <ul>
+          <li>Nettoyage de la racine du projet: suppression des dossiers vides data/, src/ et tests/.</li>
+          <li>Suppression du dossier __pycache__/ genere automatiquement par Python.</li>
+          <li>Mise a jour de la documentation (HTML et Markdown) pour refleter la nouvelle structure.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.9</div>
+        <ul>
+          <li>Reduction de la taille d affichage des captures dans l aide/documentation pour un rendu plus compact.</li>
+          <li>Mise a jour de la documentation Markdown pour afficher les captures en largeur controlee.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.8</div>
+        <ul>
+          <li>Nettoyage des assets: suppression des anciennes captures SVG devenues obsoletes.</li>
+          <li>Conservation des captures PNG comme source unique pour la documentation.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.7</div>
+        <ul>
+          <li>Correction des references d images dans la documentation HTML et Markdown pour utiliser les captures PNG generees.</li>
+          <li>Remplacement de l ancienne capture d erreur SVG par la capture About PNG actuellement maintenue.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.6</div>
+        <ul>
+          <li>Remplacement de la methode de capture d ecran par une capture ciblee de la fenetre de l application (coordonnees detectees automatiquement).</li>
+          <li>Ajout d un fallback automatique en plein ecran si la detection de fenetre echoue.</li>
+          <li>Amelioration des messages d erreur pour distinguer clairement les droits Accessibility et Screen Recording.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.5</div>
+        <ul>
+          <li>Refonte visuelle de l interface principale avec une charte plus moderne (palette, typographie, cartes).</li>
+          <li>Ajout d un ecran de saisie plus lisible et d un clavier recompose avec un alignement uniforme.</li>
+          <li>Ajout des touches parenthese, point decimal et DEL pour une saisie plus confortable.</li>
+          <li>Ajout des raccourcis clavier (saisie directe, Entree pour calculer, Retour arriere pour supprimer, Echap pour effacer).</li>
+          <li>Conservation des acces Documentation, Historique et About via le menu Aide.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.4</div>
+        <ul>
+          <li>Correction ergonomique macOS: ajout d un bouton Aide visible directement dans la fenetre.</li>
+          <li>Le bouton Aide ouvre un menu deroulant avec Documentation, Historique et About.</li>
+          <li>Le menu macOS (barre systeme) est conserve en complement.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.3</div>
+        <ul>
+          <li>Suppression du bouton About en bas de la calculatrice pour eviter le doublon visuel.</li>
+          <li>Conservation de l acces About via le menu Aide uniquement.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.2</div>
+        <ul>
+          <li>Ajout d un menu Aide dans l interface Tkinter.</li>
+          <li>Ajout d un lien direct vers la documentation locale (docs/documentation.html).</li>
+          <li>Ajout d un lien direct vers l historique des modifications (docs/historique.html).</li>
+          <li>Integration de l option About dans le menu pour centraliser les acces d aide.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.1</div>
+        <ul>
+          <li>Diagnostic effectue: les captures automatiques etaient bloquees par les permissions macOS (Accessibility et Screen Recording).</li>
+          <li>Ajout d une option technique CALC_AUTO_ABOUT=1 dans l application pour ouvrir automatiquement la boite About lors des captures.</li>
+          <li>Ajout du script scripts/capture_screenshots.sh pour generer les vraies captures PNG (principale + About) une fois les permissions accordees.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="meta">Date: 2026-04-19 | Version: 1.0.0</div>
+        <ul>
+          <li>Creation de la documentation initiale du projet.</li>
+          <li>Ajout d une documentation HTML complete dans docs/documentation.html.</li>
+          <li>Ajout des captures illustratives dans docs/images.</li>
+          <li>Remplacement du bouton About (lien web) par une boite de message locale.</li>
+          <li>Personnalisation du contenu de la boite About (version, auteur, description).</li>
+          <li>Amelioration visuelle de l interface Tkinter (theme, couleurs, espacement, boutons).</li>
+          <li>Ajout du present historique des modifications.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
